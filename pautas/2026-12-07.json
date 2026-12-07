@@ -1,0 +1,242 @@
+{
+ "data": "2026-12-07",
+ "itens": [
+  {
+   "n": 1,
+   "horario": "07:00",
+   "cat": "bolso",
+   "tag": "Bolso",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+   "resumo": "A moeda americana encerrou a semana acima de R$ 5,70, com valorização de 3,5% no acumulado do período.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nA moeda americana encerrou a semana acima de R$ 5,70, com valorização de 3,5% no acumulado do período.\n\nFonte: Agência Brasil\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #dolar #economia",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-001.mp4",
+   "narracao": "Dólar fecha acima de cinco reais e setenta centavos e sobe três vírgula cinco por cento na semana. A moeda americana encerrou a semana acima de cinco reais e setenta centavos, com valorização de três vírgula cinco por cento no acumulado do período."
+  },
+  {
+   "n": 2,
+   "horario": "08:00",
+   "cat": "esporte",
+   "tag": "Esporte",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Rebeca Andrade é penta no Prêmio Brasil Olímpico",
+   "resumo": "A ginasta chegou ao quinto troféu da premiação e foi a maior vencedora desta edição.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/maior-vencedora-rebeca-andrade-e-penta-no-premio-brasil-olimpico",
+   "cta": "seguir",
+   "foto": "/tmp/fotos-2026-12-07/Rebeca_Andrade_Rio_2016.jpg",
+   "foto_credito": "Foto: Agência Brasil Fotografias / Wikimedia Commons, CC BY 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Rebeca_Andrade_Rio_2016.jpg",
+   "foto_licenca": "CC BY 2.0",
+   "legenda": "A ginasta chegou ao quinto troféu da premiação e foi a maior vencedora desta edição.\n\nFonte: Agência Brasil\nFoto: Agência Brasil Fotografias / Wikimedia Commons (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Rebeca_Andrade_Rio_2016.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #rebecaandrade #ginastica",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-002.mp4",
+   "narracao": "Rebeca Andrade é penta no Prêmio Brasil Olímpico. A ginasta chegou ao quinto troféu da premiação e foi a maior vencedora desta edição."
+  },
+  {
+   "n": 3,
+   "horario": "09:00",
+   "cat": "servico",
+   "tag": "Saúde",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Casos graves de covid sobem em dez estados e no DF",
+   "resumo": "A Fiocruz aponta aumento dos casos graves da doença em dez estados e no Distrito Federal.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz",
+   "cta": "seguir",
+   "legenda": "A Fiocruz aponta aumento dos casos graves da doença em dez estados e no Distrito Federal.\n\nFonte: Agência Brasil\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #covid #saude",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-003.mp4",
+   "narracao": "Casos graves de covid sobem em dez estados e no Distrito Federal. A Fiocruz aponta aumento dos casos graves da doença em dez estados e no Distrito Federal."
+  },
+  {
+   "n": 4,
+   "horario": "10:30",
+   "cat": "mundo",
+   "tag": "Mundo",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Warren Buffett morre aos 96 anos",
+   "resumo": "O investidor americano conhecido como Oráculo de Omaha morreu aos 96 anos.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/investidor-lendario-warren-buffett-morre-aos-96-anos",
+   "cta": "seguir",
+   "foto": "/tmp/fotos-2026-12-07/Warren_Buffett_KU_Visit.jpg",
+   "foto_credito": "Foto: Mark Hirschey / Wikimedia Commons, CC BY-SA 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg",
+   "foto_licenca": "CC BY-SA 2.0",
+   "legenda": "O investidor americano conhecido como Oráculo de Omaha morreu aos 96 anos.\n\nFonte: Agência Brasil\nFoto: Mark Hirschey / Wikimedia Commons (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #warrenbuffett #investimentos",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-004.mp4",
+   "narracao": "Warren Buffett morre aos noventa e seis anos. O investidor americano conhecido como Oráculo de Omaha morreu aos noventa e seis anos.",
+   "audio_noticia": "/tmp/audios-2026-12-07/n-004.mp3"
+  },
+  {
+   "n": 5,
+   "horario": "12:00",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Palmeiras vence o Grêmio e é penta da Copa do Brasil",
+   "resumo": "O Palmeiras derrotou o Grêmio por 2 a 1 na final e conquistou o pentacampeonato da Copa do Brasil.",
+   "fonte": "Agência Brasil e Lance",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nO Palmeiras derrotou o Grêmio por 2 a 1 na final e conquistou o pentacampeonato da Copa do Brasil.\n\nFonte: Agência Brasil e Lance\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #palmeiras #copadobrasil",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-005.mp4",
+   "narracao": "Palmeiras vence o Grêmio e é penta da Copa do Brasil. O Palmeiras derrotou o Grêmio por dois a um na final e conquistou o pentacampeonato da Copa do Brasil."
+  },
+  {
+   "n": 6,
+   "horario": "13:00",
+   "cat": "politica",
+   "tag": "Política",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "STF forma maioria pela Lei da Dosimetria",
+   "resumo": "Com o voto de Flávio Dino, o plenário virtual do Supremo chegou à maioria para validar a lei.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
+   "cta": "seguir",
+   "legenda": "Com o voto de Flávio Dino, o plenário virtual do Supremo chegou à maioria para validar a lei.\n\nFonte: Agência Brasil\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #stf #dosimetria",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-006.mp4",
+   "narracao": "S T F forma maioria pela Lei da Dosimetria. Com o voto de Flávio Dino, o plenário virtual do Supremo chegou à maioria para validar a lei."
+  },
+  {
+   "n": 7,
+   "horario": "15:00",
+   "cat": "bolso",
+   "tag": "Economia",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Economia recua 0,4% no terceiro trimestre",
+   "resumo": "O PIB brasileiro teve queda de 0,4% no terceiro trimestre, segundo o IBGE.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nO PIB brasileiro teve queda de 0,4% no terceiro trimestre, segundo o IBGE.\n\nFonte: Agência Brasil\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #pib #ibge",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-007.mp4",
+   "narracao": "Economia recua zero vírgula quatro por cento no terceiro trimestre. O P I B brasileiro teve queda de zero vírgula quatro por cento no terceiro trimestre, segundo o I B G E."
+  },
+  {
+   "n": 8,
+   "horario": "17:00",
+   "cat": "esporte",
+   "tag": "Esporte",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Brasil vence o México e vai ao Mundial de Basquete",
+   "resumo": "A vitória sobre os mexicanos garantiu a vaga brasileira no Mundial de Basquete de 2027.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-derrota-mexico-e-assegura-vaga-no-mundial-de-basquete-de-2027",
+   "cta": "seguir",
+   "legenda": "A vitória sobre os mexicanos garantiu a vaga brasileira no Mundial de Basquete de 2027.\n\nFonte: Agência Brasil\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #basquete #selecaobrasileira",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-008.mp4",
+   "narracao": "Brasil vence o México e vai ao Mundial de Basquete. A vitória sobre os mexicanos garantiu a vaga brasileira no Mundial de Basquete de dois mil e vinte e sete."
+  },
+  {
+   "n": 9,
+   "horario": "18:00",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Botafogo é rebaixado pela 4ª vez no Brasileirão",
+   "resumo": "Goleado pelo Santos, que garantiu vaga na Libertadores, o Botafogo confirmou a queda para a Série B pela quarta vez.",
+   "fonte": "Agência Brasil e Lance",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nGoleado pelo Santos, que garantiu vaga na Libertadores, o Botafogo confirmou a queda para a Série B pela quarta vez.\n\nFonte: Agência Brasil e Lance\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #botafogo #brasileirao",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-009.mp4",
+   "narracao": "Botafogo é rebaixado pela quarta vez no Brasileirão. Goleado pelo Santos, que garantiu vaga na Libertadores, o Botafogo confirmou a queda para a Série B pela quarta vez."
+  },
+  {
+   "n": 10,
+   "horario": "19:30",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Samuel Lino é eleito craque do Brasileirão 2026",
+   "resumo": "O jogador do Flamengo, campeão brasileiro, foi escolhido o melhor da competição.",
+   "fonte": "Lance",
+   "url": "https://www.lance.com.br/flamengo/samuel-lino-do-flamengo-e-eleito-craque-do-brasileirao-2026.html",
+   "cta": "seguir",
+   "legenda": "O jogador do Flamengo, campeão brasileiro, foi escolhido o melhor da competição.\n\nFonte: Lance\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #flamengo #brasileirao",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-010.mp4",
+   "narracao": "Samuel Lino é eleito craque do Brasileirão dois mil e vinte e seis. O jogador do Flamengo, campeão brasileiro, foi escolhido o melhor da competição."
+  },
+  {
+   "n": 11,
+   "horario": "20:30",
+   "cat": "tecnologia",
+   "tag": "Tecnologia",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Privacidade lidera preocupações dos brasileiros com IA",
+   "resumo": "Os riscos ligados à privacidade aparecem em primeiro lugar entre as preocupações dos brasileiros com a inteligência artificial.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/ia-riscos-ligados-privacidade-lideram-preocupacoes-de-brasileiros",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nOs riscos ligados à privacidade aparecem em primeiro lugar entre as preocupações dos brasileiros com a inteligência artificial.\n\nFonte: Agência Brasil\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #ia #tecnologia",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-011.mp4",
+   "narracao": "Privacidade lidera preocupações dos brasileiros com I A. Os riscos ligados à privacidade aparecem em primeiro lugar entre as preocupações dos brasileiros com a inteligência artificial."
+  },
+  {
+   "n": 12,
+   "horario": "21:30",
+   "cat": "famosos",
+   "tag": "Famosos",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Avenida Brasil 2 começa com luto e novo vilão",
+   "resumo": "A sequência da novela, apresentada na CCXP 26, terá início marcado por um luto e pela chegada de um novo vilão na trama central.",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/pop/tv/ccxp-26-avenida-brasil-2-comecara-com-luto-e-novo-vilao-na-trama-central/",
+   "cta": "seguir",
+   "legenda": "A sequência da novela, apresentada na CCXP 26, terá início marcado por um luto e pela chegada de um novo vilão na trama central.\n\nFonte: CNN Brasil\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #avenidabrasil #novela",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-07/cnb-2026-12-07-012.mp4",
+   "narracao": "Avenida Brasil 2 começa com luto e novo vilão. A sequência da novela, apresentada na C C X P vinte e seis, terá início marcado por um luto e pela chegada de um novo vilão na trama central."
+  }
+ ]
+}
