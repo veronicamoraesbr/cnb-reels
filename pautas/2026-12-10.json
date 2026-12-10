@@ -1,0 +1,250 @@
+{
+ "data": "2026-12-10",
+ "itens": [
+  {
+   "n": 1,
+   "horario": "07:00",
+   "cat": "servico",
+   "tag": "Serviço",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Alerta vermelho de calor atinge cinco estados",
+   "resumo": "O aviso do Inmet para onda de calor vale até 14 de dezembro em áreas de Minas Gerais, Bahia, Goiás, Piauí e Tocantins.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nO aviso do Inmet para onda de calor vale até 14 de dezembro em áreas de Minas Gerais, Bahia, Goiás, Piauí e Tocantins.\n\nFonte: Agência Brasil\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #calor #clima",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-001.mp4"
+  },
+  {
+   "n": 2,
+   "horario": "08:00",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "São Paulo fica perto de Rafael Guanaes",
+   "resumo": "O ex-técnico do Mirassol está próximo de assumir o São Paulo no lugar de Dorival Júnior, segundo o Lance, mas ainda não há anúncio oficial.",
+   "fonte": "Lance!",
+   "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quarta-9-12.html",
+   "cta": "seguir",
+   "legenda": "O ex-técnico do Mirassol está próximo de assumir o São Paulo no lugar de Dorival Júnior, segundo o Lance, mas ainda não há anúncio oficial.\n\nFonte: Lance!\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #saopaulo #futebol",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-002.mp4"
+  },
+  {
+   "n": 3,
+   "horario": "09:00",
+   "cat": "futebol",
+   "tag": "Esporte",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Milan x Sunderland passa na CazéTV às 17h",
+   "resumo": "Os times se enfrentam nesta quinta-feira (10), em San Siro, pela Liga Europa, às 17h no horário de Brasília.",
+   "fonte": "Bolavip",
+   "url": "https://br.bolavip.com/futebol/jogos-de-hoje-10-12-2026-futebol-na-tv",
+   "cta": "venda",
+   "foto": "/tmp/fotos-2026-12-10/San_Siro_Stadium_02.jpg",
+   "foto_credito": "Foto: Zakarie Faibis / Wikimedia Commons, CC BY-SA 4.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:San_Siro_Stadium_02.jpg",
+   "foto_licenca": "CC BY-SA 4.0",
+   "legenda": "📢 Publicidade\n\nOs times se enfrentam nesta quinta-feira (10), em San Siro, pela Liga Europa, às 17h no horário de Brasília.\n\nFonte: Bolavip\nFoto: Zakarie Faibis / Wikimedia Commons (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:San_Siro_Stadium_02.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #ligaeuropa #futebol",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-003.mp4",
+   "narracao": "Milan e Sunderland se enfrentam nesta quinta, em San Siro, pela Liga Europa. O jogo é às dezessete horas, no horário de Brasília, na Cazé tê vê."
+  },
+  {
+   "n": 4,
+   "horario": "10:30",
+   "cat": "mundo",
+   "tag": "Mundo",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Zelensky diz que Trump não quer vitória da Ucrânia",
+   "resumo": "Em entrevista ao site Politico, o presidente ucraniano afirmou que os Estados Unidos não querem que a Ucrânia vença a guerra.",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/internacional/trump-nao-quer-que-a-ucrania-venca-a-guerra-diz-zelensky/",
+   "cta": "seguir",
+   "foto": "/tmp/fotos-2026-12-10/Visite_de_Volodymyr_Zelensky_au_Conseil_de_l_Europe_-_04.jpg",
+   "foto_credito": "Foto: Le Commissaire / Wikimedia Commons, CC BY-SA 3.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Visite_de_Volodymyr_Zelensky_au_Conseil_de_l%27Europe_-_04.jpg",
+   "foto_licenca": "CC BY-SA 3.0",
+   "legenda": "Em entrevista ao site Politico, o presidente ucraniano afirmou que os Estados Unidos não querem que a Ucrânia vença a guerra.\n\nFonte: CNN Brasil\nFoto: Le Commissaire / Wikimedia Commons (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Visite_de_Volodymyr_Zelensky_au_Conseil_de_l%27Europe_-_04.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #ucrania #mundo",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-004.mp4"
+  },
+  {
+   "n": 5,
+   "horario": "12:00",
+   "cat": "economia",
+   "tag": "Economia",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Copom mantém a Selic em 13,75% ao ano",
+   "resumo": "Em decisão unânime, o Banco Central deixou os juros básicos sem mudança pela segunda reunião seguida.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+   "cta": "venda",
+   "foto": "/tmp/fotos-2026-12-10/Edif_cio_Sede_do_Banco_Central_do_Brasil_em_Bras_lia.jpg",
+   "foto_credito": "Foto: Banco Central do Brasil / Wikimedia Commons, CC BY 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg",
+   "foto_licenca": "CC BY 2.0",
+   "legenda": "📢 Publicidade\n\nEm decisão unânime, o Banco Central deixou os juros básicos sem mudança pela segunda reunião seguida.\n\nFonte: Agência Brasil\nFoto: Banco Central do Brasil / Wikimedia Commons (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #selic #economia",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-005.mp4",
+   "narracao": "Copom mantém a Selic em treze vírgula setenta e cinco por cento ao ano. Em decisão unânime, o Banco Central deixou os juros básicos sem mudança pela segunda reunião seguida."
+  },
+  {
+   "n": 6,
+   "horario": "13:00",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Jardine encerra conversas com o Flamengo",
+   "resumo": "Segundo a ESPN, o técnico André Jardine parou de negociar com o Flamengo e tem acerto verbal com o Orlando City, dos Estados Unidos.",
+   "fonte": "ESPN",
+   "url": "https://espn.com.br/futebol/mercado-da-bola/artigo/_/id/17619159/jardine-encerra-conversas-flamengo-recusa-mexicanos-acerto-verbal-orlando-city",
+   "cta": "seguir",
+   "foto": "/tmp/fotos-2026-12-10/Est_dio_do_Maracan_-_panorama.jpg",
+   "foto_credito": "Foto: Rodrigo Silveira Camargo / Wikimedia Commons, Public domain",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Maracan%C3%A3_-_panorama.jpg",
+   "foto_licenca": "Public domain",
+   "legenda": "Segundo a ESPN, o técnico André Jardine parou de negociar com o Flamengo e tem acerto verbal com o Orlando City, dos Estados Unidos.\n\nFonte: ESPN\nFoto: Rodrigo Silveira Camargo / Wikimedia Commons (Public domain) https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Maracan%C3%A3_-_panorama.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #flamengo #futebol",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-006.mp4"
+  },
+  {
+   "n": 7,
+   "horario": "15:00",
+   "cat": "esporte",
+   "tag": "Esporte",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Sesi Bauru encara o VakifBank nesta quinta",
+   "resumo": "Já na semifinal do Mundial de Clubes de vôlei, o Sesi Bauru disputa a liderança do grupo às 17h, com transmissão da GE TV e do sportv 2.",
+   "fonte": "TV Sim Brasil e Antenados na TV e Streaming",
+   "url": "https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/09/bauru-garante-vaga-semifinal-mundial-volei",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nJá na semifinal do Mundial de Clubes de vôlei, o Sesi Bauru disputa a liderança do grupo às 17h, com transmissão da GE TV e do sportv 2.\n\nFonte: TV Sim Brasil e Antenados na TV e Streaming\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #volei #mundialdeclubes",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-007.mp4",
+   "narracao": "Sesi Bauru encara o Vakif Bank nesta quinta. Já na semifinal do Mundial de Clubes de vôlei, o time disputa a liderança do grupo às dezessete horas, na GE tê vê e no esportê vê dois."
+  },
+  {
+   "n": 8,
+   "horario": "17:00",
+   "cat": "economia",
+   "tag": "Bolso",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Mega-Sena sorteia R$ 7 milhões nesta quinta",
+   "resumo": "Ninguém acertou as seis dezenas no sorteio de terça, e o próximo concurso, nesta quinta-feira (10), tem prêmio estimado em R$ 7 milhões.",
+   "fonte": "Agora Litoral",
+   "url": "https://agoralitoral.com.br/2026/12/09/mega-sena-3-096-acumula-e-premio-vai-a-r-7-milhoes-veja-os-numeros-sorteados/",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nNinguém acertou as seis dezenas no sorteio de terça, e o próximo concurso, nesta quinta-feira (10), tem prêmio estimado em R$ 7 milhões.\n\nFonte: Agora Litoral\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #megasena #loteria",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-008.mp4"
+  },
+  {
+   "n": 9,
+   "horario": "18:00",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Yuri Alberto é oferecido ao Santos",
+   "resumo": "Segundo o Lance, o atacante do Corinthians foi oferecido ao Santos após acionar o clube na Justiça do Trabalho, mas não há negociação aberta.",
+   "fonte": "Lance!",
+   "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quarta-9-12.html",
+   "cta": "seguir",
+   "foto": "/tmp/fotos-2026-12-10/Arena_Corinthians_Pitch.jpg",
+   "foto_credito": "Foto: Leonardo Lourenço/Portal da Copa / Wikimedia Commons, CC BY-SA 3.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Arena_Corinthians_Pitch.jpg",
+   "foto_licenca": "CC BY-SA 3.0",
+   "legenda": "Segundo o Lance, o atacante do Corinthians foi oferecido ao Santos após acionar o clube na Justiça do Trabalho, mas não há negociação aberta.\n\nFonte: Lance!\nFoto: Leonardo Lourenço/Portal da Copa / Wikimedia Commons (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Arena_Corinthians_Pitch.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #corinthians #santos",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-009.mp4"
+  },
+  {
+   "n": 10,
+   "horario": "19:30",
+   "cat": "politica",
+   "tag": "Política",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "CCJ aprova fim da prescrição para feminicídio",
+   "resumo": "A comissão do Senado aprovou projeto que torna feminicídio e estupro imprescritíveis, e o texto vai à Câmara se não houver recurso ao plenário.",
+   "fonte": "Agência Brasil",
+   "url": "https://www.agenciatocantins.com.br/noticia/114035/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
+   "cta": "seguir",
+   "foto": "/tmp/fotos-2026-12-10/Fachada_do_Congresso_Nacional_48079664402_.jpg",
+   "foto_credito": "Foto: Senado Federal / Wikimedia Commons, CC BY 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Fachada_do_Congresso_Nacional_(48079664402).jpg",
+   "foto_licenca": "CC BY 2.0",
+   "legenda": "A comissão do Senado aprovou projeto que torna feminicídio e estupro imprescritíveis, e o texto vai à Câmara se não houver recurso ao plenário.\n\nFonte: Agência Brasil\nFoto: Senado Federal / Wikimedia Commons (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Fachada_do_Congresso_Nacional_(48079664402).jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #senado #politica",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-010.mp4",
+   "narracao": "C C J do Senado aprova fim da prescrição para feminicídio e estupro. O texto vai à Câmara, se não houver recurso ao plenário."
+  },
+  {
+   "n": 11,
+   "horario": "20:30",
+   "cat": "curiosidade",
+   "tag": "Curiosidades",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Brasil tem 1ª alta de nascimentos em seis anos",
+   "resumo": "Dados do IBGE mostram que o país teve cerca de 2,4 milhões de nascimentos em 2025, um aumento de 3% sobre o ano anterior.",
+   "fonte": "Agência Brasil",
+   "url": "https://news.symplexia.com/pt-br/2026/12/ciencia-meio-ambiente/vida/numero-de-nascimentos-cresce-3-em-2025-primeira-alta-apos-seis-anos/",
+   "cta": "venda",
+   "legenda": "📢 Publicidade\n\nDados do IBGE mostram que o país teve cerca de 2,4 milhões de nascimentos em 2025, um aumento de 3% sobre o ano anterior.\n\nFonte: Agência Brasil\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #ibge #curiosidades",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-011.mp4",
+   "narracao": "Brasil tem primeira alta de nascimentos em seis anos. Dados do I B G E mostram que o país teve cerca de dois milhões e quatrocentos mil nascimentos em 2025, um aumento de três por cento."
+  },
+  {
+   "n": 12,
+   "horario": "21:30",
+   "cat": "famosos",
+   "tag": "Famosos",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Lulu Santos anuncia turnê para 2027",
+   "resumo": "A turnê Voltando tem shows em São Paulo, em 22 de maio, e no Rio, em 19 de junho, com venda geral a partir de sexta-feira (11).",
+   "fonte": "O Tempo",
+   "url": "https://otempo.com.br/entretenimento/2026/12/8/lulu-santos-anuncia-nova-turne-para-2027-saiba-detalhes",
+   "cta": "seguir",
+   "legenda": "A turnê Voltando tem shows em São Paulo, em 22 de maio, e no Rio, em 19 de junho, com venda geral a partir de sexta-feira (11).\n\nFonte: O Tempo\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #lulusantos #musica",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-10/cnb-2026-12-10-012.mp4"
+  }
+ ]
+}
