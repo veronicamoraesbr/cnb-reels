@@ -1,0 +1,265 @@
+{
+ "data": "2026-12-11",
+ "itens": [
+  {
+   "n": 1,
+   "horario": "07:00",
+   "cat": "servico",
+   "tag": "Saúde",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Brasil recebe 25 mil doses de vacina contra mpox",
+   "resumo": "O lote entregue ao SUS permite imunizar mais de 60 mil pessoas dos grupos de risco, em esquema de duas doses.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-001.mp4",
+   "narracao": "Brasil recebe vinte e cinco mil doses de vacina contra M P O X. O lote entregue ao SUS permite imunizar mais de sessenta mil pessoas dos grupos de risco, em esquema de duas doses.",
+   "legenda": "📢 Publicidade\n\nO lote entregue ao SUS permite imunizar mais de 60 mil pessoas dos grupos de risco, em esquema de duas doses.\n\nFonte: Agência Brasil\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #saude #vacina"
+  },
+  {
+   "n": 2,
+   "horario": "08:00",
+   "cat": "mundo",
+   "tag": "Mundo",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Navi Pillay recebe o Nobel da Paz em Oslo",
+   "resumo": "A jurista sul-africana, ex-chefe de direitos humanos da ONU, recebeu o prêmio nesta quinta-feira em cerimônia na Noruega.",
+   "fonte": "Daily Maverick",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-honouring-the-courage-to-make-peace/",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-002.mp4",
+   "legenda": "A jurista sul-africana, ex-chefe de direitos humanos da ONU, recebeu o prêmio nesta quinta-feira em cerimônia na Noruega.\n\nFonte: Daily Maverick\nFoto: Antônio Cruz (Agência Brasil) / Wikimedia Commons (CC BY 3.0 br) https://commons.wikimedia.org/wiki/File:Navanethem_Pillay.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #nobel #mundo",
+   "foto": "/tmp/fotos-2026-12-11/Navanethem_Pillay.jpg",
+   "foto_credito": "Foto: Antônio Cruz (Agência Brasil) / Wikimedia Commons, CC BY 3.0 br",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Navanethem_Pillay.jpg",
+   "foto_licenca": "CC BY 3.0 br"
+  },
+  {
+   "n": 3,
+   "horario": "09:00",
+   "cat": "esporte",
+   "tag": "Esporte",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Copa Feminina 2027 terá novo lote de ingressos",
+   "resumo": "A venda exclusiva para clientes Visa começa segunda-feira, dia 14, no site da Fifa, com entradas a partir de 30 reais em jogos selecionados.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-003.mp4",
+   "legenda": "📢 Publicidade\n\nA venda exclusiva para clientes Visa começa segunda-feira, dia 14, no site da Fifa, com entradas a partir de 30 reais em jogos selecionados.\n\nFonte: Agência Brasil\nFoto: Luis Dantas / Wikimedia Commons (Public domain) https://commons.wikimedia.org/wiki/File:Estadio_Mane_Garrincha_02.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #copafeminina #futebol",
+   "foto": "/tmp/fotos-2026-12-11/Estadio_Mane_Garrincha_02.jpg",
+   "foto_credito": "Foto: Luis Dantas / Wikimedia Commons, Public domain",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Estadio_Mane_Garrincha_02.jpg",
+   "foto_licenca": "Public domain"
+  },
+  {
+   "n": 4,
+   "horario": "10:30",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Flamengo avalia novos nomes para técnico",
+   "resumo": "Sem treinador, o clube descartou André Jardine, e agora aparecem como opções Rogério Ceni, Dorival Júnior e Joaquín Papa.",
+   "fonte": "Lance",
+   "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-10-12.html",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-004.mp4",
+   "legenda": "Sem treinador, o clube descartou André Jardine, e agora aparecem como opções Rogério Ceni, Dorival Júnior e Joaquín Papa.\n\nFonte: Lance\nFoto: Rodrigo Soldon / Wikimedia Commons (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Maracan%C3%A3_from_mountain.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #flamengo #futebol",
+   "foto": "/tmp/fotos-2026-12-11/Est_dio_do_Maracan_from_mountain.jpg",
+   "foto_credito": "Foto: Rodrigo Soldon / Wikimedia Commons, CC BY 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Maracan%C3%A3_from_mountain.jpg",
+   "foto_licenca": "CC BY 2.0"
+  },
+  {
+   "n": 5,
+   "horario": "12:00",
+   "cat": "economia",
+   "tag": "Economia",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Dólar dispara e fecha perto de R$ 5,80",
+   "resumo": "A moeda americana subiu cerca de 1,7% nesta quinta, em dia de dúvidas sobre o ajuste fiscal e de alta de juros nos Estados Unidos.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-005.mp4",
+   "narracao": "Dólar dispara e fecha perto de cinco reais e oitenta centavos. A moeda americana subiu cerca de um vírgula sete por cento nesta quinta, em dia de dúvidas sobre o ajuste fiscal e de alta de juros nos Estados Unidos.",
+   "legenda": "📢 Publicidade\n\nA moeda americana subiu cerca de 1,7% nesta quinta, em dia de dúvidas sobre o ajuste fiscal e de alta de juros nos Estados Unidos.\n\nFonte: Agência Brasil\nFoto: Milad Mosapoor / Wikimedia Commons (Public domain) https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #dolar #economia",
+   "foto": "/tmp/fotos-2026-12-11/US_Dollar_banknotes_I.jpg",
+   "foto_credito": "Foto: Milad Mosapoor / Wikimedia Commons, Public domain",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg",
+   "foto_licenca": "Public domain"
+  },
+  {
+   "n": 6,
+   "horario": "13:00",
+   "cat": "politica",
+   "tag": "Política",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Lula é diplomado para o quarto mandato",
+   "resumo": "Em cerimônia no TSE, o presidente e o vice Geraldo Alckmin receberam os diplomas que os habilitam para o novo governo.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-006.mp4",
+   "narracao": "Lula é diplomado para o quarto mandato. Em cerimônia no T S E, o presidente e o vice Geraldo Alckmin receberam os diplomas que os habilitam para o novo governo.",
+   "legenda": "Em cerimônia no TSE, o presidente e o vice Geraldo Alckmin receberam os diplomas que os habilitam para o novo governo.\n\nFonte: Agência Brasil\nFoto: Lula Oficial / Wikimedia Commons (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:10.02.2022-Ex-presidente_Luiz_In%C3%A1cio_Lula_da_Silva_-_Retratos_Lula_(51873545903).jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #lula #politica",
+   "foto": "/tmp/fotos-2026-12-11/10.02.2022-Ex-presidente_Luiz_In_cio_Lula_da_Silva_-_Retratos_Lula_51873545903_..jpg",
+   "foto_credito": "Foto: Lula Oficial / Wikimedia Commons, CC BY-SA 4.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:10.02.2022-Ex-presidente_Luiz_In%C3%A1cio_Lula_da_Silva_-_Retratos_Lula_(51873545903).jpg",
+   "foto_licenca": "CC BY-SA 4.0"
+  },
+  {
+   "n": 7,
+   "horario": "15:00",
+   "cat": "esporte",
+   "tag": "Vôlei",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Osasco e Bauru estão na semifinal do Mundial",
+   "resumo": "Os dois times brasileiros de vôlei feminino enfrentam as equipes turcas VakifBank e Eczacibasi neste sábado, em São Paulo.",
+   "fonte": "Lance",
+   "url": "https://www.lance.com.br/volei/osasco-vence-e-avanca-no-mundial-de-volei-veja-confrontos-da-semifinal.html",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-007.mp4",
+   "narracao": "Osasco e Bauru estão na semifinal do Mundial. Os dois times brasileiros de vôlei feminino enfrentam as equipes turcas Vakifbank e Eczacibashi neste sábado, em São Paulo.",
+   "legenda": "📢 Publicidade\n\nOs dois times brasileiros de vôlei feminino enfrentam as equipes turcas VakifBank e Eczacibasi neste sábado, em São Paulo.\n\nFonte: Lance\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #volei #mundialdeclubes"
+  },
+  {
+   "n": 8,
+   "horario": "17:00",
+   "cat": "curiosidade",
+   "tag": "Clima",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "El Niño deve seguir intenso até março",
+   "resumo": "A agência climática dos Estados Unidos prevê que o fenômeno perca força depois disso e chegue à neutralidade por volta de junho de 2027.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-008.mp4",
+   "legenda": "📢 Publicidade\n\nA agência climática dos Estados Unidos prevê que o fenômeno perca força depois disso e chegue à neutralidade por volta de junho de 2027.\n\nFonte: Agência Brasil\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #elnino #clima"
+  },
+  {
+   "n": 9,
+   "horario": "18:00",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Cruzeiro pede R$ 40 milhões por Gabigol",
+   "resumo": "Segundo a ESPN, o clube mineiro quer 6,5 milhões de euros para vender o atacante em definitivo ao Santos e não pretende emprestá-lo de novo.",
+   "fonte": "Bolavip (com ESPN)",
+   "url": "https://br.bolavip.com/cruzeiro/cruzeiro-gabigol-santos-rs-40-milhoes",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-009.mp4",
+   "narracao": "Cruzeiro pede quarenta milhões de reais por Gabigol. Segundo a E S P N, o clube mineiro quer seis milhões e meio de euros para vender o atacante em definitivo ao Santos e não pretende emprestá-lo de novo.",
+   "legenda": "Segundo a ESPN, o clube mineiro quer 6,5 milhões de euros para vender o atacante em definitivo ao Santos e não pretende emprestá-lo de novo.\n\nFonte: Bolavip (com ESPN)\nFoto: Marcelo Camargo/Agência Brasil / Wikimedia Commons (CC BY 3.0 br) https://commons.wikimedia.org/wiki/File:Gabriel_Barbosa_2016b.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #gabigol #santos",
+   "foto": "/tmp/fotos-2026-12-11/Gabriel_Barbosa_2016b.jpg",
+   "foto_credito": "Foto: Marcelo Camargo/Agência Brasil / Wikimedia Commons, CC BY 3.0 br",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Gabriel_Barbosa_2016b.jpg",
+   "foto_licenca": "CC BY 3.0 br"
+  },
+  {
+   "n": 10,
+   "horario": "19:30",
+   "cat": "bolso",
+   "tag": "Bolso",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Gasolina segue com imposto menor até dia 31",
+   "resumo": "Um decreto prorrogou até o fim do ano a redução dos tributos federais sobre gasolina e etanol.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-010.mp4",
+   "narracao": "Gasolina segue com imposto menor até o dia trinta e um. Um decreto prorrogou até o fim do ano a redução dos tributos federais sobre gasolina e etanol.",
+   "legenda": "📢 Publicidade\n\nUm decreto prorrogou até o fim do ano a redução dos tributos federais sobre gasolina e etanol.\n\nFonte: Agência Brasil\nFoto: Senado Federal / Wikimedia Commons (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Senado_Federal_do_Brasil_Fotos_produzidas_pelo_Senado_(16330953910).jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #gasolina #economia",
+   "foto": "/tmp/fotos-2026-12-11/Senado_Federal_do_Brasil_Fotos_produzidas_pelo_Senado_16330953910_.jpg",
+   "foto_credito": "Foto: Senado Federal / Wikimedia Commons, CC BY 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Senado_Federal_do_Brasil_Fotos_produzidas_pelo_Senado_(16330953910).jpg",
+   "foto_licenca": "CC BY 2.0"
+  },
+  {
+   "n": 11,
+   "horario": "20:30",
+   "cat": "famosos",
+   "tag": "Música",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Alanis Morissette fará show no Brasil em 2027",
+   "resumo": "A cantora canadense se apresenta em São Paulo no dia 18 de novembro, e a venda geral de ingressos começa na próxima quarta-feira, dia 16.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/entretenimento/2026/12/10/alanis-morissette-anuncia-show-em-sao-paulo-em-novembro-de-2027-veja-precos",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-011.mp4",
+   "legenda": "A cantora canadense se apresenta em São Paulo no dia 18 de novembro, e a venda geral de ingressos começa na próxima quarta-feira, dia 16.\n\nFonte: O Tempo\nFoto: livepict.com / Wikimedia Commons (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Alanis_Morissette_at_Espacio_Movistar_1.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #alanismorissette #musica",
+   "foto": "/tmp/fotos-2026-12-11/Alanis_Morissette_at_Espacio_Movistar_1.jpg",
+   "foto_credito": "Foto: livepict.com / Wikimedia Commons, CC BY-SA 3.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Alanis_Morissette_at_Espacio_Movistar_1.jpg",
+   "foto_licenca": "CC BY-SA 3.0",
+   "foto_posicao": "50% 4%"
+  },
+  {
+   "n": 12,
+   "horario": "21:30",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Palmeiras pega o Mamelodi neste sábado",
+   "resumo": "O time brasileiro entra em campo às 14h em Doha, pela Copa Intercontinental, e quem vencer decide o título contra o PSG.",
+   "fonte": "Revista Oeste",
+   "url": "https://revistaoeste.com/esporte/noticias-do-palmeiras-hoje-10-12-2026/",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-11/cnb-2026-12-11-012.mp4",
+   "narracao": "Palmeiras pega o Mamelodi neste sábado. O time brasileiro entra em campo às duas da tarde em Doha, pela Copa Intercontinental, e quem vencer decide o título contra o P S G.",
+   "legenda": "📢 Publicidade\n\nO time brasileiro entra em campo às 14h em Doha, pela Copa Intercontinental, e quem vencer decide o título contra o PSG.\n\nFonte: Revista Oeste\nFoto: Zairon / Wikimedia Commons (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #palmeiras #futebol",
+   "foto": "/tmp/fotos-2026-12-11/Doha_Skyline_01.jpg",
+   "foto_credito": "Foto: Zairon / Wikimedia Commons, CC BY 4.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg",
+   "foto_licenca": "CC BY 4.0"
+  }
+ ]
+}
