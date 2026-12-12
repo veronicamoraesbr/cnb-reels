@@ -91,6 +91,17 @@
         "https://www.em.com.br/gerais/2026/12/7551718-queda-de-torre-de-energia-mata-seis-pessoas-no-norte-de-minas.html"
       ],
       "agendado_para": "2026-12-09T18:35:00-03:00"
+    },
+    {
+      "data": "2026-12-12",
+      "hora": "06:22",
+      "titulo": "Explosão na Sérvia deixa centenas de feridos",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/internacional/explosao-em-area-industrial-deixa-feridos-na-servia-dizem-autoridades/",
+        "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+        "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+      ],
+      "agendado_para": "2026-12-12T06:33:00-03:00"
     }
   ]
 }
