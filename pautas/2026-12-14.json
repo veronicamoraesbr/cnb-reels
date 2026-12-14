@@ -1,0 +1,262 @@
+{
+ "data": "2026-12-14",
+ "itens": [
+  {
+   "n": 1,
+   "horario": "07:00",
+   "cat": "servico",
+   "tag": "Clima",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Semana começa com calor extremo e alerta de chuva",
+   "resumo": "O Inmet tem aviso vermelho de calor para o oeste da Bahia e o sul do Piauí nesta segunda, e o Paraná começa a semana com alerta amarelo.",
+   "fonte": "Brasil 61 e Bem Paraná",
+   "url": "https://bemparana.com.br/noticias/parana/nada-de-novo-parana-inicia-semana-com-calor-e-alerta-para-temporais",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-001.mp4",
+   "foto": "/tmp/fotos-2026-12-14/Aproxima_o_de_tempestade.jpg",
+   "foto_credito": "Foto: Gualter Naves / Wikimedia Commons, CC BY-SA 4.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Aproxima%C3%A7%C3%A3o_de_tempestade.jpg",
+   "foto_licenca": "CC BY-SA 4.0",
+   "legenda": "📢 Publicidade\n\nO Inmet tem aviso vermelho de calor para o oeste da Bahia e o sul do Piauí nesta segunda, e o Paraná começa a semana com alerta amarelo.\n\nFonte: Brasil 61 e Bem Paraná\nFoto: Gualter Naves / Wikimedia Commons (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Aproxima%C3%A7%C3%A3o_de_tempestade.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #calor #clima"
+  },
+  {
+   "n": 2,
+   "horario": "08:00",
+   "cat": "mundo",
+   "tag": "Mundo",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Trump diz que algo deve acontecer em Cuba",
+   "resumo": "O presidente americano afirmou que ainda não pensa em ação militar, enquanto Cuba chama de fantasiosas as reportagens sobre pressão pelo exílio de líderes.",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-algo-provavelmente-acontecera-em-cuba-em-um-futuro-proximo/",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-002.mp4",
+   "foto": "/tmp/fotos-2026-12-14/Havana_Capitolio_in_2019.jpg",
+   "foto_credito": "Foto: Tacorontey / Wikimedia Commons, CC BY-SA 4.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Havana_Capitolio_in_2019.jpg",
+   "foto_licenca": "CC BY-SA 4.0",
+   "legenda": "O presidente americano afirmou que ainda não pensa em ação militar, enquanto Cuba chama de fantasiosas as reportagens sobre pressão pelo exílio de líderes.\n\nFonte: CNN Brasil\nFoto: Tacorontey / Wikimedia Commons (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Havana_Capitolio_in_2019.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #cuba #trump"
+  },
+  {
+   "n": 3,
+   "horario": "09:00",
+   "cat": "esporte",
+   "tag": "Vôlei",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Osasco bate Bauru e leva o bronze mundial",
+   "resumo": "O time venceu o Sesi Bauru por 3 sets a 0, em São Paulo, e ficou pela segunda vez seguida em terceiro no Mundial de Clubes de vôlei feminino.",
+   "narracao": "Osasco bate Bauru e leva o bronze mundial. O time venceu o Sesi Bauru por três sets a zero, em São Paulo, e ficou pela segunda vez seguida em terceiro no Mundial de Clubes de vôlei feminino.",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://www.gazetaesportiva.com/mais-esportes/volei/osasco-vence-sesi-bauru-bronze-mundial-clubes-volei-feminino/",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-003.mp4",
+   "legenda": "📢 Publicidade\n\nO time venceu o Sesi Bauru por 3 sets a 0, em São Paulo, e ficou pela segunda vez seguida em terceiro no Mundial de Clubes de vôlei feminino.\n\nFonte: Gazeta Esportiva\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #volei #osasco"
+  },
+  {
+   "n": 4,
+   "horario": "10:30",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Santos quer manter Cuca para 2027",
+   "resumo": "Reeleito presidente, Marcelo Teixeira trata a permanência do técnico como prioridade, mas a renovação ainda não está fechada.",
+   "fonte": "Lance!",
+   "url": "https://www.lance.com.br/santos/reeleito-no-santos-marcelo-teixeira-mira-permanencia-de-cuca-e-renovacoes-no-elenco.html",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-004.mp4",
+   "foto": "/tmp/fotos-2026-12-14/Est_dio_Urbano_Caldeira_Vila_Belmiro_-_vista_interna.jpg",
+   "foto_credito": "Foto: Nikolas Maciel Fabrício / Wikimedia Commons, Public domain",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Urbano_Caldeira_(Vila_Belmiro)_-_vista_interna.jpg",
+   "foto_licenca": "Public domain",
+   "legenda": "Reeleito presidente, Marcelo Teixeira trata a permanência do técnico como prioridade, mas a renovação ainda não está fechada.\n\nFonte: Lance!\nFoto: Nikolas Maciel Fabrício / Wikimedia Commons (Public domain) https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Urbano_Caldeira_(Vila_Belmiro)_-_vista_interna.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #santos #futebol"
+  },
+  {
+   "n": 5,
+   "horario": "12:00",
+   "cat": "economia",
+   "tag": "Economia",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Segunda parcela do 13º cai até sexta-feira",
+   "resumo": "Como o dia 20 será domingo, as empresas têm até 18 de dezembro para pagar, já com o desconto do INSS e, quando houver, do Imposto de Renda.",
+   "narracao": "Segunda parcela do décimo terceiro cai até sexta-feira. Como o dia 20 será domingo, as empresas têm até 18 de dezembro para pagar, já com o desconto do I N S S e, quando houver, do Imposto de Renda.",
+   "fonte": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/empresas-terao-menos-tempo-para-pagar-a-2a-parcela-do-13o-em-2026-veja-a-data-limite/",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-005.mp4",
+   "foto": "/tmp/fotos-2026-12-14/20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg",
+   "foto_credito": "Foto: Oleg Yunakov / Wikimedia Commons, CC BY-SA 4.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg",
+   "foto_licenca": "CC BY-SA 4.0",
+   "legenda": "📢 Publicidade\n\nComo o dia 20 será domingo, as empresas têm até 18 de dezembro para pagar, já com o desconto do INSS e, quando houver, do Imposto de Renda.\n\nFonte: Folha Vitória\nFoto: Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #13salario #dinheiro"
+  },
+  {
+   "n": 6,
+   "horario": "13:00",
+   "cat": "esporte",
+   "tag": "Skate",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Rayssa se machuca e fica em 4º no Super Crown",
+   "resumo": "Com a mão esquerda machucada, a skatista sofreu quedas na final em São Paulo e viu o título ficar com a japonesa Yumeka Oda.",
+   "narracao": "Rayssa se machuca e fica em quarto no Super Crown. Com a mão esquerda machucada, a skatista sofreu quedas na final em São Paulo e viu o título ficar com a japonesa Yumeka Oda.",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/esportes/mais-esportes/2026/12/13/rayssa-leal-sofre-quedas-no-super-crown-2026-e-encerra-sequencia-de-titulos.html",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-006.mp4",
+   "legenda": "Com a mão esquerda machucada, a skatista sofreu quedas na final em São Paulo e viu o título ficar com a japonesa Yumeka Oda.\n\nFonte: O Povo\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #rayssaleal #skate"
+  },
+  {
+   "n": 7,
+   "horario": "15:00",
+   "cat": "economia",
+   "tag": "Economia",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Ata do Copom sai nesta terça-feira",
+   "resumo": "O Banco Central vai detalhar por que manteve a Selic em 13,75% ao ano pela segunda reunião seguida.",
+   "narracao": "Ata do Copom sai nesta terça-feira. O Banco Central vai detalhar por que manteve a Selic em treze vírgula setenta e cinco por cento ao ano pela segunda reunião seguida.",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-007.mp4",
+   "foto": "/tmp/fotos-2026-12-14/Edif_cio_Sede_do_Banco_Central_do_Brasil_em_Bras_lia.jpg",
+   "foto_credito": "Foto: Banco Central do Brasil / Wikimedia Commons, CC BY 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg",
+   "foto_licenca": "CC BY 2.0",
+   "legenda": "📢 Publicidade\n\nO Banco Central vai detalhar por que manteve a Selic em 13,75% ao ano pela segunda reunião seguida.\n\nFonte: InfoMoney\nFoto: Banco Central do Brasil / Wikimedia Commons (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #selic #juros"
+  },
+  {
+   "n": 8,
+   "horario": "17:00",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Palmeiras volta aos treinos em 6 de janeiro",
+   "resumo": "O clube marcou a reapresentação do elenco, e Abel Ferreira, com férias estendidas, vai desfalcar o time nos primeiros jogos do Paulistão.",
+   "fonte": "Lance!",
+   "url": "https://www.lance.com.br/palmeiras/palmeiras-define-data-de-reapresentacao-do-elenco-abel-tera-periodo-estendido-de-ferias.html",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-008.mp4",
+   "foto": "/tmp/fotos-2026-12-14/AllianzParquePanor_mica.jpg",
+   "foto_credito": "Foto: Roberto Sabino / Wikimedia Commons, CC BY 2.0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:AllianzParquePanor%C3%A2mica.jpg",
+   "foto_licenca": "CC BY 2.0",
+   "legenda": "O clube marcou a reapresentação do elenco, e Abel Ferreira, com férias estendidas, vai desfalcar o time nos primeiros jogos do Paulistão.\n\nFonte: Lance!\nFoto: Roberto Sabino / Wikimedia Commons (CC BY 2.0) https://commons.wikimedia.org/wiki/File:AllianzParquePanor%C3%A2mica.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #palmeiras #futebol"
+  },
+  {
+   "n": 9,
+   "horario": "18:00",
+   "cat": "famosos",
+   "tag": "Famosos",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Mell Muzzillo vence a Dança dos Famosos",
+   "resumo": "Ela levou o título de 2026 após apresentar tango e samba na final, com Breno Ferreira em segundo lugar e MC Livinho em terceiro.",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/entretenimento/danca-dos-famosos-2026-saiba-quem-e-o-grande-campeao-da-disputa",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-009.mp4",
+   "legenda": "Ela levou o título de 2026 após apresentar tango e samba na final, com Breno Ferreira em segundo lugar e MC Livinho em terceiro.\n\nFonte: Metrópoles\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #dancadosfamosos #tv"
+  },
+  {
+   "n": 10,
+   "horario": "19:30",
+   "cat": "politica",
+   "tag": "Política",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Motta decide se leva maioridade penal a voto",
+   "resumo": "O presidente da Câmara deve definir na terça se pauta a proposta que reduz a maioridade de 18 para 16 anos, já aprovada em comissão especial.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/congresso/2026/12/13/congresso-vota-orcamento-de-2027-na-ultima-semana-do-ano-e-motta-decide-se-pauta-maioridade-penal",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-010.mp4",
+   "foto": "/tmp/fotos-2026-12-14/Brazilian_National_Congress.jpg",
+   "foto_credito": "Foto: Eurico Zimbres / Wikimedia Commons, CC BY-SA 2.5",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg",
+   "foto_licenca": "CC BY-SA 2.5",
+   "legenda": "O presidente da Câmara deve definir na terça se pauta a proposta que reduz a maioridade de 18 para 16 anos, já aprovada em comissão especial.\n\nFonte: O Tempo\nFoto: Eurico Zimbres / Wikimedia Commons (CC BY-SA 2.5) https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #maioridadepenal #camara"
+  },
+  {
+   "n": 11,
+   "horario": "20:30",
+   "cat": "tecnologia",
+   "tag": "Tecnologia",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Hackers com IA teriam invadido 80 sites nos EUA",
+   "resumo": "Uma empresa britânica de cibersegurança diz que o grupo atacou páginas do governo em poucas horas, mas os números ainda não têm confirmação oficial.",
+   "narracao": "Hackers com inteligência artificial teriam invadido 80 sites nos Estados Unidos. Uma empresa britânica de cibersegurança diz que o grupo atacou páginas do governo em poucas horas, mas os números ainda não têm confirmação oficial.",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/internacional/hackers-usaram-ia-para-atacar-80-sites-do-governo-dos-eua-diz-apuracao/",
+   "cta": "venda",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-011.mp4",
+   "foto": "/tmp/fotos-2026-12-14/Backlit_laptop_keyboard_Unsplash_.jpg",
+   "foto_credito": "Foto: Markus Petritz petritzdesigns / Wikimedia Commons, CC0",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Backlit_laptop_keyboard_(Unsplash).jpg",
+   "foto_licenca": "CC0",
+   "legenda": "📢 Publicidade\n\nUma empresa britânica de cibersegurança diz que o grupo atacou páginas do governo em poucas horas, mas os números ainda não têm confirmação oficial.\n\nFonte: CNN Brasil\nFoto: Markus Petritz petritzdesigns / Wikimedia Commons (CC0) https://commons.wikimedia.org/wiki/File:Backlit_laptop_keyboard_(Unsplash).jpg\n\nCaixa Rápido: mais de 100 opções de serviço para sair do aperto financeiro, encontrar uma fonte de renda honesta ou dar o primeiro passo para mudar de carreira. Clique no link da bio e saiba mais.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #ia #tecnologia"
+  },
+  {
+   "n": 12,
+   "horario": "21:30",
+   "cat": "futebol",
+   "tag": "Futebol",
+   "formato": "reels",
+   "redes": [
+    "instagram",
+    "youtube"
+   ],
+   "titulo": "Yuri Alberto toparia jogar no Flamengo",
+   "resumo": "Os empresários do atacante dizem que ele aceitaria a mudança em 2027, mas afirmam que o clube ainda não fez nenhum movimento.",
+   "fonte": "Lance! e Terra",
+   "url": "https://www.lance.com.br/flamengo/empresarios-revelam-que-yuri-alberto-jogaria-no-flamengo-mas-negam-contato.html",
+   "cta": "seguir",
+   "video": "https://raw.githubusercontent.com/veronicamoraesbr/cnb-reels/main/videos/2026-12-14/cnb-2026-12-14-012.mp4",
+   "foto": "/tmp/fotos-2026-12-14/Est_dio_do_Maracan_-_panorama.jpg",
+   "foto_credito": "Foto: Rodrigo Silveira Camargo / Wikimedia Commons, Public domain",
+   "foto_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Maracan%C3%A3_-_panorama.jpg",
+   "foto_licenca": "Public domain",
+   "legenda": "Os empresários do atacante dizem que ele aceitaria a mudança em 2027, mas afirmam que o clube ainda não fez nenhum movimento.\n\nFonte: Lance! e Terra\nFoto: Rodrigo Silveira Camargo / Wikimedia Commons (Public domain) https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Maracan%C3%A3_-_panorama.jpg\n\nSiga a CNB e fique por dentro de tudo que acontece no mundo.\n\n🤖 Narração gerada por IA.\n\n#noticias #cnb #flamengo #futebol"
+  }
+ ]
+}
